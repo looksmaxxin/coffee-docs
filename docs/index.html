@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тёплый помол — документация</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/themes/buble.css">
+  <style>
+    :root { --theme-color: #6f4e37; }
+    img { border-radius: 8px; max-width: 100%; }
+    @media screen and (max-width: 600px) {
+      html, body { overflow-x: hidden; }
+      body .content { left: 0 !important; }
+      .sidebar { left: -300px !important; }
+      .markdown-section {
+        max-width: 100%; box-sizing: border-box;
+        padding: 1em 14px; font-size: 15px;
+      }
+      .markdown-section * { box-sizing: border-box; }
+      .markdown-section table {
+        display: block; overflow-x: auto; white-space: nowrap;
+      }
+      .markdown-section img { width: 100%; }
+      .sidebar-toggle { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">Загрузка…</div>
+  <script>
+    window.$docsify = {
+      name: 'Тёплый помол',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      homepage: 'README.md',
+      basePath: './',
+      auto2top: true
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+</body>
+</html>
